@@ -1,7 +1,7 @@
 <img src="https://imgur.com/Z9n1y5S.gif" height=47% width=47% align="right">
 
 <h1 align="center">💫 About Me: </h1>
-🔭 I’m currently a second year studying in SRMIST.I am learning Web Development and Machine Learning<br><br>👨‍💻 My social media handle https://www.linkedin.com/in/aditi-ghosh-b16bb6276//<br><br>📫 How to reach me aditighosh138@gmail.com<br><br>
+🔭 I’m currently a fourth year studying in SRMIST.I am learning Web Development and Machine Learning<br><br>👨‍💻 My social media handle https://www.linkedin.com/in/aditi-ghosh-b16bb6276//<br><br>📫 How to reach me aditighosh138@gmail.com<br><br>
 
 
 ## 🌐 Socials:
